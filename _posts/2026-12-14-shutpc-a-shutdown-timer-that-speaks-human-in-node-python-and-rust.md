@@ -2,6 +2,7 @@
 layout: post
 title: "shutpc: a shutdown timer that speaks human — in Node, Python and Rust"
 date: 2026-12-14T16:30:00+05:30
+canonical_url: https://dev.to/authoritydmc/shutpc-a-shutdown-timer-that-speaks-human-in-node-python-and-rust-3jk3
 tags:
   - "cli"
   - "opensource"
@@ -20,6 +21,8 @@ npx shutpc 90m          # shutdown in 90 minutes
 shutpc at 23:30         # tonight at 23:30
 shutpc 3400s            # shown back as: in 56m 40s · at 15:23
 ```
+
+![shutpc in a terminal](https://raw.githubusercontent.com/authoritydmc/shutpc/main/docs/promotion-terminal.png)
 
 `shutdown` is the default action and `--in` is optional, so the time alone is enough.
 Before anything runs it shows the exact OS command, the firing clock time,
