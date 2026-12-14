@@ -1,0 +1,13 @@
+title: RajLabs Blog
+description: Notes on code, tools and experiments by Raj Dubey — including shutpc, a cross-platform shutdown/sleep timer in Node, Python and Rust.
+author:
+  name: Raj Dubey
+url: "https://blog.rajlabs.in"
+baseurl: ""
+timezone: Asia/Kolkata
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+markdown: kramdown
